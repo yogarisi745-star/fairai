@@ -2,6 +2,8 @@
 
 An end-to-end prototype designed to prevent algorithmic and human bias in criminal justice risk assessments, ensure judicial transparency through immutable blockchain records, and hold both AI models and human judges accountable.
 
+**Live demo:** [https://fairai-legal-system.streamlit.app/](https://fairai-legal-system.streamlit.app/)
+
 ---
 
 ## 🏛️ System Architecture & Workflow
